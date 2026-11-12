@@ -323,7 +323,7 @@ local importSupportingApps = helpers.registerKeyDownHandler(function(event)
   -- check for Cmd+I before the expensive frontmostApplication() call
   if keyCode == hs.keycodes.map["i"] and flags.cmd then
     local app = hs.application.frontmostApplication()
-    local apps = { "FreeCAD", "Bambu Studio", "OrcaSlicer" }
+    local apps = { "FreeCAD", "Bambu Studio", "OrcaSlicer", "Linear" }
     if app and hs.fnutils.contains(apps, app:name()) then
       hs.eventtap.keyStroke({"cmd"}, "i", 0, app)
       return true -- stop original event (don’t pass through)
