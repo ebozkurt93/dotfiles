@@ -21,6 +21,8 @@ command = "zsh -c ~/dotfiles/ghostty/.config/ghostty/startup.sh"
 
 keybind = super+c=copy_to_clipboard
 keybind = super+v=paste_from_clipboard
+keybind = super+backquote=goto_window:next
+keybind = super+shift+backquote=goto_window:previous
 
 
 window-decoration = true
