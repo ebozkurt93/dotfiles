@@ -67,6 +67,7 @@ with pkgs;
     # ai
     llmAgents.claude-code
     codexNoDaemon
+    llmAgents.terminal-browser
     # llmAgents.opencode
   ]
   ++ lib.optionals stdenv.isDarwin [
